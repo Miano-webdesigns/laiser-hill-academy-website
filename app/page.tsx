@@ -1,5 +1,10 @@
+import dynamic from 'next/dynamic'
+import { connection } from 'next/server'
 import HomePage from '@/components/home-page'
+import { isChristmasSeason } from '@/lib/season'
 import { createPageMetadata } from '@/lib/site'
+
+const ChristmasCard = dynamic(() => import('@/components/christmas/christmas-card'))
 
 export const metadata = createPageMetadata({
   path: '/',
@@ -8,6 +13,9 @@ export const metadata = createPageMetadata({
   absoluteTitle: true,
 })
 
-export default function Page() {
-  return <HomePage />
+export default async function Page() {
+  await connection()
+  const christmasMode = isChristmasSeason()
+
+  return <HomePage christmasCard={christmasMode ? <ChristmasCard /> : null} />
 }

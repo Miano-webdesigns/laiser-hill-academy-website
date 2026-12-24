@@ -1,8 +1,13 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
+import dynamic from 'next/dynamic'
 import { Inter, Poppins } from 'next/font/google'
+import { connection } from 'next/server'
+import { isChristmasSeason } from '@/lib/season'
 import { SCHOOL_LOGO, SITE_URL } from '@/lib/site'
 import './globals.css'
+
+const SeasonalChrome = dynamic(() => import('@/components/christmas/seasonal-chrome'))
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', weight: ['400', '500', '600'] })
 const poppins = Poppins({ subsets: ['latin'], variable: '--font-poppins', weight: ['600', '700', '800'] })
@@ -63,11 +68,15 @@ const schoolStructuredData = {
   },
 }
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  await connection()
+  const christmasMode = isChristmasSeason()
+
   return (
-    <html lang="en" className={`${inter.variable} ${poppins.variable}`}>
+    <html lang="en" className={`${inter.variable} ${poppins.variable}${christmasMode ? ' christmas-mode' : ''}`}>
       <body className="antialiased">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schoolStructuredData) }} />
+        {christmasMode && <SeasonalChrome />}
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
