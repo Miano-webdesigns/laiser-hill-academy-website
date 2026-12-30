@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight, Menu, X } from 'lucide-react'
+import { getPolicyNavLinks } from '@/lib/policies'
 
 const aboutLinks = [
   { href: '/#welcome', label: 'Welcome' },
@@ -10,9 +11,9 @@ const aboutLinks = [
   { href: '/#vision-mission', label: 'Vision, Mission & Values' },
   { href: '/#leadership', label: 'School Leadership' },
   { href: '/#gallery', label: 'Our Campus' },
-  { href: '/calendar', label: 'School Calendar' },
-  { href: '/policies', label: 'School Policies' },
 ]
+
+const policyLinks = getPolicyNavLinks()
 
 const academicsLinks = [
   { href: '/academics/kindergarten', label: 'Kindergarten' },
@@ -38,7 +39,7 @@ export function SiteHeader() {
           <span>Ongata Rongai · Nairobi, Kenya</span>
         </div>
       </div>
-      <header className="main-header content-main-header">
+      <header className="main-header content-main-header full-nav-header">
         <div className="wide header-inner">
           <Link href="/" className="brand" onClick={close}>
             <img className="crest-image" src="/images/lh/lha-logo.png" alt="Laiser Hill Academy crest" />
@@ -77,6 +78,15 @@ export function SiteHeader() {
               </div>
             </div>
             <Link href="/#contact" onClick={close}>Contact</Link>
+            <Link className="nav-service-link" href="/calendar" onClick={close}>School Calendar</Link>
+            <div className="nav-dropdown">
+              <button type="button" className="nav-service-link">School Policies</button>
+              <div className="dropdown-menu">
+                {policyLinks.map((link) => (
+                  <Link href={link.href} key={link.href} onClick={close}>{link.label}</Link>
+                ))}
+              </div>
+            </div>
             <a className="nav-service-link" href="https://lha.mzizi.co.ke/ISIMSLogin.aspx" target="_blank" rel="noreferrer">Student&apos;s Portal</a>
             <a className="nav-service-link" href="https://laiserhillacademy.moodlecloud.com/login/index.php" target="_blank" rel="noreferrer">Online Learning</a>
             <Link className="nav-cta" href="/admissions" onClick={close}>Enquire now <ArrowRight size={15} /></Link>

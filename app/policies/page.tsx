@@ -41,8 +41,11 @@ export default function PoliciesPage() {
           <div className="policies-grid">
             {policies.map((policy) => (
               <Link className="policy-card" href={`/policies/${policy.slug}`} key={policy.slug}>
-                <span className={policy.status === 'published' ? 'policy-badge policy-badge--published' : 'policy-badge policy-badge--soon'}>
-                  {getPolicyStatusLabel(policy)}
+                <span className="policy-card-tags">
+                  <span className={policy.status === 'published' ? 'policy-badge policy-badge--published' : 'policy-badge policy-badge--soon'}>
+                    {getPolicyStatusLabel(policy)}
+                  </span>
+                  {policy.status === 'published' && policy.pdf ? <span className="policy-tag">PDF</span> : null}
                 </span>
                 <h2>{policy.title}</h2>
                 <p>{policy.summary}</p>

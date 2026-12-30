@@ -3,6 +3,7 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import Link from 'next/link'
 import { ArrowDown, ArrowRight, ChevronLeft, ChevronRight, Menu, Phone, MessageCircle, X } from 'lucide-react'
+import { getPolicyNavLinks } from '@/lib/policies'
 
 const slides = [
   { src: '/school-assets/home/465138957_18332440999149567_6796621401731126664_n.webp', alt: 'Laiser Hill Academy learners gathered outdoors', label: 'A place to grow' },
@@ -13,6 +14,7 @@ const slides = [
 ]
 
 const aboutLinks = ['Welcome', 'Our History', 'Vision, Mission & Values', 'School Leadership', 'Our Campus']
+const policyLinks = getPolicyNavLinks()
 const pathwayImages = [
   { title: 'Kindergarten', detail: 'Playgroup, PP1 & PP2', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/kindergaten%20school.webp-hMfUHY4Rr776Mp4Hudvb7FKz7VK5Mp.png', alt: 'Two young Laiser Hill learners in red school sweaters' },
   { title: 'Primary School', detail: 'Grades 1–6', src: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Primary%20cover%20photo-jkjdGVd5YkRMfnAE2VqlXx7D9vpIJL.jpg', alt: 'Primary school learners studying together at Laiser Hill Academy, Ongata Rongai' },
@@ -33,14 +35,14 @@ function Header() {
   const [open, setOpen] = useState(false)
   return <>
     <div className="utility"><div className="wide"><span>Learn with purpose. Lead with character.</span><span>Ongata Rongai · Nairobi, Kenya</span></div></div>
-    <header className="main-header"><div className="wide header-inner">
+    <header className="main-header full-nav-header"><div className="wide header-inner">
       <Link href="/" className="brand"><Crest /><span><b>Laiser Hill Academy</b><em>To greater heights</em></span></Link>
       <div className="header-right"><button className="mobile-toggle" onClick={() => setOpen(!open)} aria-label="Toggle navigation">{open ? <X /> : <Menu />}</button></div>
       <nav className={open ? 'nav open' : 'nav'} aria-label="Primary navigation">
         <Link href="/" onClick={() => setOpen(false)}>Home</Link>
-        <div className="nav-dropdown"><button>About us</button><div className="dropdown-menu">{aboutLinks.map((link) => <a href={link === 'Our Campus' ? '#gallery' : `#${link.toLowerCase().replaceAll(' ', '-').replaceAll(',', '')}`} key={link}>{link}</a>)}<Link href="/calendar" onClick={() => setOpen(false)}>School Calendar</Link><Link href="/policies" onClick={() => setOpen(false)}>School Policies</Link></div></div>
+        <div className="nav-dropdown"><button>About us</button><div className="dropdown-menu">{aboutLinks.map((link) => <a href={link === 'Our Campus' ? '#gallery' : `#${link.toLowerCase().replaceAll(' ', '-').replaceAll(',', '')}`} key={link}>{link}</a>)}</div></div>
         <div className="nav-dropdown"><button>Academics</button><div className="dropdown-menu"><a href="/academics/kindergarten">Kindergarten</a><a href="/academics/primary-junior">Primary &amp; Junior School</a><a href="/academics/senior-school">Senior School</a><a href="/academics/international-school">International School</a></div></div><div className="nav-dropdown"><button type="button">Admissions</button><div className="dropdown-menu"><Link href="/admissions" onClick={() => setOpen(false)}>Admissions</Link><Link href="/admissions/fees" onClick={() => setOpen(false)}>Fees</Link></div></div><a href="#contact" onClick={() => setOpen(false)}>Contact</a>
-        <a className="nav-service-link" href="https://lha.mzizi.co.ke/ISIMSLogin.aspx" target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>Student&apos;s Portal</a>
+        <Link className="nav-service-link" href="/calendar" onClick={() => setOpen(false)}>School Calendar</Link><div className="nav-dropdown"><button type="button" className="nav-service-link">School Policies</button><div className="dropdown-menu">{policyLinks.map((link) => <Link href={link.href} key={link.href} onClick={() => setOpen(false)}>{link.label}</Link>)}</div></div><a className="nav-service-link" href="https://lha.mzizi.co.ke/ISIMSLogin.aspx" target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>Student&apos;s Portal</a>
         <a className="nav-service-link" href="https://laiserhillacademy.moodlecloud.com/login/index.php" target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>Online Learning</a>
         <Link className="nav-cta" href="/admissions" onClick={() => setOpen(false)}>Enquire now <ArrowRight size={15} /></Link>
       </nav>
