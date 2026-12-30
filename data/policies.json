@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "code-of-conduct",
+    "title": "School Code of Conduct",
+    "summary": "Expected standards of behaviour for all learners at Laiser Hill Academy.",
+    "status": "coming-soon"
+  },
+  {
+    "slug": "uniform-policy",
+    "title": "Uniform Policy",
+    "summary": "How learners are expected to dress in school uniform at Laiser Hill Academy.",
+    "status": "coming-soon"
+  },
+  {
+    "slug": "laptop-policy",
+    "title": "Laptop & Device Policy",
+    "summary": "Guidance on the use of laptops and personal devices for learning at Laiser Hill Academy.",
+    "status": "coming-soon"
+  },
+  {
+    "slug": "drug-and-substance-abuse-policy",
+    "title": "Drug & Substance Abuse Policy",
+    "summary": "How Laiser Hill Academy approaches drugs and substance abuse and supports learner welfare.",
+    "status": "coming-soon"
+  }
+]

@@ -1,6 +1,7 @@
 import dynamic from 'next/dynamic'
 import { connection } from 'next/server'
 import HomePage from '@/components/home-page'
+import { KeyDatesSection } from '@/components/key-dates-section'
 import { isChristmasSeason } from '@/lib/season'
 import { createPageMetadata } from '@/lib/site'
 
@@ -17,5 +18,5 @@ export default async function Page() {
   await connection()
   const christmasMode = isChristmasSeason()
 
-  return <HomePage christmasCard={christmasMode ? <ChristmasCard /> : null} />
+  return <HomePage christmasCard={christmasMode ? <ChristmasCard /> : null} keyDates={<KeyDatesSection />} />
 }

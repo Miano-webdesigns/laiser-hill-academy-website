@@ -1,0 +1,18 @@
+[
+  {
+    "id": "term-1-opening-boarders",
+    "title": "Term 1 opening – Boarders report",
+    "audience": "Boarders",
+    "start": "2027-01-05T17:00:00+03:00",
+    "note": "Boarders to report by 5:00 pm.",
+    "category": "Term dates"
+  },
+  {
+    "id": "term-1-opening-day-scholars",
+    "title": "Term 1 opening – Day scholars report",
+    "audience": "Day scholars",
+    "start": "2027-01-06T07:30:00+03:00",
+    "note": "Day scholars to report by 7:30 am.",
+    "category": "Term dates"
+  }
+]

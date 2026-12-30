@@ -1,0 +1,207 @@
+.key-dates {
+  background: var(--violet);
+  border-top: 1px solid rgba(2, 132, 199, .14);
+  border-bottom: 1px solid rgba(2, 132, 199, .14);
+  padding: 86px 0 90px;
+}
+
+.key-dates-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 34px;
+}
+
+.key-dates-kicker {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: .2em;
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--ink);
+  opacity: .68;
+  margin-bottom: 14px;
+}
+
+.key-dates h2 {
+  font: 700 clamp(44px, 5vw, 66px)/.95 var(--font-serif);
+  letter-spacing: -.04em;
+  margin: 0;
+  color: var(--ink);
+}
+
+.key-dates-term {
+  font: italic 600 clamp(22px, 2.4vw, 30px)/1.1 var(--font-serif);
+  color: var(--blue);
+  margin: 0 0 4px;
+  white-space: nowrap;
+}
+
+.key-dates-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.key-dates-card {
+  display: flex;
+  gap: 20px;
+  background: var(--lavender);
+  border: 1px solid rgba(2, 132, 199, .18);
+  padding: 22px;
+}
+
+.key-dates-date {
+  flex: 0 0 auto;
+  width: 94px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  background: var(--blue);
+  color: var(--white);
+  padding: 14px 8px;
+  text-align: center;
+}
+
+.key-dates-date .calendar-date-day {
+  font: 700 46px/.9 var(--font-serif);
+  letter-spacing: -.04em;
+}
+
+.key-dates-date .calendar-date-month {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .18em;
+}
+
+.key-dates-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.key-dates-weekday {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.key-dates-title {
+  font: 700 clamp(20px, 2vw, 23px)/1.2 var(--font-serif);
+  margin: 0;
+  color: var(--ink);
+}
+
+.key-dates-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 2px 0 0;
+}
+
+.key-dates-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.key-dates-time svg {
+  color: var(--blue);
+  flex: 0 0 auto;
+}
+
+.key-dates-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--violet);
+  color: var(--ink);
+  border: 1px solid rgba(2, 132, 199, .3);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .04em;
+}
+
+.key-dates-actions {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.key-dates-add {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+.key-dates-add:hover,
+.key-dates-add:focus-visible {
+  color: var(--red);
+}
+
+.key-dates-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(2, 132, 199, .22);
+}
+
+.key-dates-note {
+  margin: 0;
+  color: var(--ink);
+  opacity: .72;
+  font-size: 14px;
+}
+
+.key-dates-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.key-dates-all:hover,
+.key-dates-all:focus-visible {
+  color: var(--red);
+}
+
+@media (max-width: 800px) {
+  .key-dates { padding: 64px 0; }
+  .key-dates-header { align-items: flex-start; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+  .key-dates-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .key-dates-card { padding: 16px; gap: 14px; }
+  .key-dates-date { width: 76px; }
+  .key-dates-date .calendar-date-day { font-size: 38px; }
+}

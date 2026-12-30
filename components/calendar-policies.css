@@ -1,0 +1,595 @@
+.info-section {
+  background: var(--lavender);
+  padding: 56px 0 90px;
+}
+
+.info-lead {
+  max-width: 720px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.75;
+  margin: 0 0 28px;
+}
+
+.info-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  padding: 11px 16px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .02em;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.info-button:hover,
+.info-button:focus-visible {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.info-button--primary {
+  background: var(--red);
+  border-color: var(--red);
+  color: var(--white);
+}
+
+.info-button--primary:hover,
+.info-button--primary:focus-visible {
+  background: var(--red-hover);
+  border-color: var(--red-hover);
+  color: var(--white);
+}
+
+.content-footer .footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+}
+
+.content-footer .footer-links a:hover,
+.content-footer .footer-links a:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Calendar page */
+
+.calendar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.calendar-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.calendar-filter {
+  border: 1px solid rgba(2, 132, 199, .35);
+  border-radius: 999px;
+  background: var(--lavender);
+  color: var(--ink);
+  padding: 8px 15px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.calendar-filter:hover,
+.calendar-filter:focus-visible {
+  border-color: var(--blue);
+}
+
+.calendar-filter[aria-pressed='true'] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--white);
+}
+
+.calendar-month {
+  margin-bottom: 32px;
+}
+
+.calendar-month > h2 {
+  font: 700 clamp(24px, 3vw, 32px)/1.1 var(--font-serif);
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+.calendar-month--past {
+  margin-bottom: 22px;
+}
+
+.calendar-month--past > h3 {
+  font: 700 18px/1.2 var(--font-serif);
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+
+.calendar-events {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.calendar-event {
+  display: flex;
+  gap: 18px;
+  background: var(--lavender);
+  border: 1px solid var(--border);
+  padding: 18px;
+}
+
+.calendar-event.is-past {
+  opacity: .55;
+}
+
+.calendar-event-date {
+  flex: 0 0 auto;
+  width: 78px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  background: var(--violet);
+  color: var(--ink);
+  padding: 10px 6px;
+  text-align: center;
+}
+
+.calendar-event.is-past .calendar-event-date {
+  background: #F1F5F9;
+}
+
+.calendar-event-date .calendar-date-day {
+  font: 700 36px/.9 var(--font-serif);
+  letter-spacing: -.03em;
+}
+
+.calendar-event-date .calendar-date-month {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+}
+
+.calendar-event-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.calendar-event-weekday {
+  margin: 0 0 4px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.calendar-event-title {
+  font: 700 clamp(19px, 2vw, 22px)/1.25 var(--font-serif);
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.calendar-event-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 6px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.calendar-event-meta svg {
+  color: var(--blue);
+  flex: 0 0 auto;
+}
+
+.calendar-event-location {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.calendar-event-note {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.calendar-event-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.calendar-event-badge,
+.policy-badge {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.calendar-event-badge {
+  border-radius: 999px;
+  background: var(--violet);
+  color: var(--ink);
+  border: 1px solid rgba(2, 132, 199, .3);
+  letter-spacing: .04em;
+  text-transform: none;
+}
+
+.calendar-event-ics {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+.calendar-event-ics:hover,
+.calendar-event-ics:focus-visible {
+  color: var(--red);
+}
+
+.calendar-empty {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.calendar-past {
+  margin-top: 42px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+
+.calendar-past > h2 {
+  font: 700 clamp(24px, 3vw, 32px)/1.1 var(--font-serif);
+  color: var(--ink);
+  margin: 0 0 18px;
+}
+
+/* Policies */
+
+.policies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.policy-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--lavender);
+  border: 1px solid var(--border);
+  padding: 26px;
+  transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease;
+}
+
+.policy-card:hover,
+.policy-card:focus-visible {
+  border-color: var(--blue);
+  background: #F8FAFC;
+  box-shadow: 0 14px 28px rgba(30, 41, 59, .07);
+}
+
+.policy-card h2 {
+  font: 700 clamp(22px, 2.4vw, 27px)/1.15 var(--font-serif);
+  color: var(--ink);
+  margin: 0;
+}
+
+.policy-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.policy-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.policy-badge--soon {
+  background: var(--violet);
+  color: var(--ink);
+  border: 1px solid rgba(2, 132, 199, .3);
+}
+
+.policy-badge--published {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.policy-breadcrumb-row {
+  justify-content: flex-start !important;
+}
+
+.breadcrumbs ol {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.breadcrumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.breadcrumbs a {
+  color: var(--blue);
+}
+
+.breadcrumbs a:hover,
+.breadcrumbs a:focus-visible {
+  color: var(--red);
+}
+
+.breadcrumbs [aria-current='page'] {
+  color: var(--ink);
+}
+
+.breadcrumb-sep {
+  color: var(--muted);
+}
+
+.policy-section {
+  padding: 52px 0 90px;
+}
+
+.policy-summary {
+  max-width: 760px;
+  margin: 0 0 22px;
+  color: var(--ink);
+  font: 500 clamp(20px, 2.2vw, 24px)/1.5 var(--font-serif);
+}
+
+.policy-status-row {
+  margin: 0 0 26px;
+}
+
+.policy-notice {
+  max-width: 780px;
+  border: 1px solid rgba(2, 132, 199, .3);
+  background: var(--violet);
+  color: var(--ink);
+  padding: 24px 26px;
+}
+
+.policy-notice p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.policy-notice a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--blue);
+  text-underline-offset: 3px;
+}
+
+.policy-body {
+  max-width: 780px;
+}
+
+.policy-body-section {
+  margin-bottom: 30px;
+}
+
+.policy-body-section h2 {
+  font: 700 clamp(22px, 2.6vw, 28px)/1.2 var(--font-serif);
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+
+.policy-body p,
+.policy-body ul,
+.policy-body ol {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0 0 16px;
+}
+
+.policy-body ul,
+.policy-body ol {
+  padding-left: 22px;
+}
+
+.policy-body li {
+  margin-bottom: 6px;
+}
+
+.policy-body a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.policy-pdf {
+  max-width: 860px;
+  margin-top: 8px;
+}
+
+.policy-pdf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.policy-pdf-frame {
+  width: 100%;
+  height: min(78vh, 900px);
+  border: 1px solid var(--border);
+  background: var(--lavender);
+}
+
+/* Share bar */
+
+.share-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 44px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.share-bar-label {
+  margin: 0 6px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.share-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border);
+  background: var(--lavender);
+  color: var(--ink);
+  padding: 10px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.share-button:hover,
+.share-button:focus-visible {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.share-button--copied {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.share-button--native {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--white);
+}
+
+.share-button--native:hover,
+.share-button--native:focus-visible {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--white);
+}
+
+@media (max-width: 800px) {
+  .info-section { padding: 40px 0 64px; }
+  .policies-grid { grid-template-columns: 1fr; }
+  .policy-section { padding: 40px 0 64px; }
+  .calendar-event { padding: 14px; gap: 12px; }
+  .calendar-event-date { width: 64px; }
+  .calendar-event-date .calendar-date-day { font-size: 30px; }
+  .policy-card { padding: 20px; }
+  .policy-notice { padding: 18px 18px; }
+  .policy-pdf-frame { height: 70vh; }
+}
+
+@media print {
+  @page { margin: 14mm; }
+
+  .calendar-page .utility,
+  .policies-page .utility,
+  .content-main-header,
+  .content-backbar,
+  .content-footer,
+  .share-bar,
+  .info-button,
+  .calendar-filters,
+  .policy-pdf-actions { display: none !important; }
+
+  .content-page,
+  .info-section,
+  .policy-section { background: #fff !important; color: #000 !important; }
+
+  .info-section,
+  .policy-section { padding: 0 !important; }
+
+  .content-page .wide { width: 100% !important; margin: 0 !important; }
+
+  .content-page .content-hero {
+    background: #fff !important;
+    color: #000 !important;
+    padding: 0 0 14px !important;
+  }
+
+  .content-page .content-hero h1,
+  .content-page .content-hero .kicker { color: #000 !important; }
+  .content-page .content-hero-rule { background: #000 !important; }
+
+  .content-page a { color: #000 !important; text-decoration: none !important; }
+
+  .calendar-event,
+  .policy-card,
+  .policy-notice,
+  .policy-pdf { break-inside: avoid; }
+
+  .calendar-event.is-past { opacity: 1 !important; }
+  .calendar-event-date,
+  .policy-notice { background: #fff !important; border: 1px solid #000 !important; }
+  .policy-body p,
+  .policy-body ul,
+  .policy-body ol,
+  .policy-summary,
+  .calendar-event-note { color: #000 !important; }
+  .policy-pdf-frame { height: auto; min-height: 640px; }
+}
