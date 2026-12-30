@@ -2,25 +2,70 @@
   {
     "slug": "code-of-conduct",
     "title": "School Code of Conduct",
-    "summary": "Expected standards of behaviour for all learners at Laiser Hill Academy.",
-    "status": "coming-soon"
+    "status": "published",
+    "updated": "2026-12-30",
+    "pdf": "/documents/policies/laiser-hill-academy-code-of-conduct.pdf",
+    "acknowledgement": true,
+    "summary": "The Code of Conduct sets out the values and standards of behaviour expected of every learner at Laiser Hill Academy, in class, in the dormitories, in the dining hall and when representing the school. Each rule is listed with the action the school will take if it is broken and the reason behind it. Students sign the Social Contract at the end of the document to confirm they have read and accepted it.",
+    "keyPoints": [
+      "Students must respect the Principal, teachers, staff and each other, and must not use abusive language or violence.",
+      "Boarders must report on opening day by 5.00 pm, and all students must report in full school uniform.",
+      "Mobile phones are not allowed in school; day scholars must keep theirs at the front office. Laptops are allowed only as set out in the Laptop Policy.",
+      "Separate rules cover dormitory life, dining hall conduct, day scholars, outings and visitors, and the dress code.",
+      "Zero tolerance applies to alcohol, cigarettes, drugs and vaping, to bullying and violence, and to leaving school without written permission.",
+      "Serious breaches are heard by a disciplinary committee, and parents are consulted before any decision to exclude a student."
+    ]
   },
   {
     "slug": "uniform-policy",
     "title": "Uniform Policy",
-    "summary": "How learners are expected to dress in school uniform at Laiser Hill Academy.",
-    "status": "coming-soon"
+    "status": "published",
+    "updated": "2026-12-19",
+    "pdf": "/documents/policies/laiser-hill-academy-uniform-policy.pdf",
+    "acknowledgement": false,
+    "summary": "The Uniform Policy explains why Laiser Hill Academy expects learners to be neatly dressed in full school uniform, sets out what is worn on each day of the week, and lists the uniform items every boy and girl must bring to school. It also covers hairstyles, jewellery, make-up and nails.",
+    "keyPoints": [
+      "Full school uniform on Monday, Wednesday and Friday; school sports gear on Tuesday and Thursday.",
+      "Joggers with polo shirts on Saturday; school trousers with polo shirts for church on Sunday morning.",
+      "Crocs or open sandals may be worn for supper and prep, but not during school hours.",
+      "Separate uniform lists for boys and girls, including shirts, cardigans, joggers, polo shirts, sportswear and shoes.",
+      "No make-up, jewellery, nose rings, false eyelashes, visible tattoos, nail polish or long nails.",
+      "Girls may wear only simple black braids to mid-shoulder length or short sister braids; boys may not wear ear studs or rings."
+    ]
   },
   {
     "slug": "laptop-policy",
-    "title": "Laptop & Device Policy",
-    "summary": "Guidance on the use of laptops and personal devices for learning at Laiser Hill Academy.",
-    "status": "coming-soon"
+    "title": "Laptop Policy",
+    "status": "published",
+    "updated": "2027-01-01",
+    "updatedLabel": "January 2027",
+    "pdf": "/documents/policies/laiser-hill-academy-laptop-policy.pdf",
+    "acknowledgement": true,
+    "summary": "The Laptop Policy allows students in Grade 10 and 11, Form 4 (KCSE) and Year 10 and 11 (IGCSE) to bring laptops to school strictly for learning. It explains where laptops are stored and may be used, the responsibilities of students, and the consequences of misuse. Parents and students sign the acknowledgement at the end of the document.",
+    "keyPoints": [
+      "Laptops are for learning only: no gaming cards, SIM cards, vulgar sites or uploading content to social media.",
+      "Boarders hand in and register their laptops in the library; day scholars register theirs with the front office.",
+      "Laptops are collected from the librarian and returned by 4.30 pm, and may not be used at prep time or kept in the dormitories.",
+      "Laptops may be used in the library, robotics room, audio-visual room and physics lab, and in class only with the teacher's permission.",
+      "Students must not share or lend laptops; the school is not responsible for loss or damage.",
+      "Misuse is a serious breach of school discipline, and the school may confiscate the laptop and return it to the parent."
+    ]
   },
   {
     "slug": "drug-and-substance-abuse-policy",
-    "title": "Drug & Substance Abuse Policy",
-    "summary": "How Laiser Hill Academy approaches drugs and substance abuse and supports learner welfare.",
-    "status": "coming-soon"
+    "title": "Zero-Tolerance Substance Abuse Policy",
+    "status": "published",
+    "updated": "2026-12-30",
+    "pdf": "/documents/policies/laiser-hill-academy-drug-and-substance-abuse-policy.pdf",
+    "acknowledgement": true,
+    "summary": "Laiser Hill Academy has a strict zero-tolerance policy on drugs, alcohol, tobacco, vapes and other mind-altering substances. This policy explains what is prohibited, where it applies, how the school carries out searches and screening to keep learners safe, the safeguards that protect students' dignity and privacy, and the disciplinary consequences of a breach. Parents and students sign the acknowledgement at the end of the document.",
+    "keyPoints": [
+      "The policy applies on school grounds, on school transport, and at all school events and trips, on or off campus.",
+      "Prohibited items include illegal drugs, alcohol, tobacco and nicotine products, vapes, unauthorised medication and drug paraphernalia.",
+      "Students and their bags are searched on entry, and the school may carry out random searches, including with sniffer dogs or scanners.",
+      "Pat-down searches are limited to outer clothing, done by a staff member of the same sex with a second adult present; strip searches are never allowed.",
+      "Drug screening beyond breathalyser and nicotine tests is done only with the parents' express consent, and results are kept strictly confidential.",
+      "Breaches lead to suspension, long-term exclusion or immediate exclusion, depending on the offence, following a disciplinary hearing."
+    ]
   }
 ]
