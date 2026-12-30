@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { ArrowRight, ChevronDown } from 'lucide-react'
 import { getPolicyNavLinks } from '@/lib/policies'
 
-type NavLink = { href: string; label: string }
+type NavLink = { href: string; label: string; external?: boolean }
 
 const policyLinks = getPolicyNavLinks()
 
@@ -36,6 +36,11 @@ const pageAboutLinks: NavLink[] = [
   { href: '/#gallery', label: 'Our Campus' },
 ]
 
+const portalsLinks: NavLink[] = [
+  { href: 'https://lha.mzizi.co.ke/ISIMSLogin.aspx', label: "Student's Portal", external: true },
+  { href: 'https://laiserhillacademy.moodlecloud.com/login/index.php', label: 'Online Learning', external: true },
+]
+
 function NavDropdown({ label, links, onNavigate }: { label: string; links: NavLink[]; onNavigate?: () => void }) {
   return (
     <div className="nav-dropdown">
@@ -44,11 +49,17 @@ function NavDropdown({ label, links, onNavigate }: { label: string; links: NavLi
         <ChevronDown size={14} aria-hidden="true" />
       </button>
       <div className="dropdown-menu">
-        {links.map((link) => (
-          <Link href={link.href} key={link.href} onClick={onNavigate}>
-            {link.label}
-          </Link>
-        ))}
+        {links.map((link) =>
+          link.external ? (
+            <a href={link.href} key={link.href} target="_blank" rel="noreferrer" onClick={onNavigate}>
+              {link.label}
+            </a>
+          ) : (
+            <Link href={link.href} key={link.href} onClick={onNavigate}>
+              {link.label}
+            </Link>
+          ),
+        )}
       </div>
     </div>
   )
@@ -64,8 +75,7 @@ export function SchoolNavLinks({ homeSections = false, onNavigate }: { homeSecti
       <Link href={homeSections ? '#contact' : '/#contact'} onClick={onNavigate}>Contact</Link>
       <Link href="/calendar" onClick={onNavigate}>School Calendar</Link>
       <NavDropdown label="School Policies" links={policyLinks} onNavigate={onNavigate} />
-      <a href="https://lha.mzizi.co.ke/ISIMSLogin.aspx" target="_blank" rel="noreferrer" onClick={onNavigate}>Student&apos;s Portal</a>
-      <a href="https://laiserhillacademy.moodlecloud.com/login/index.php" target="_blank" rel="noreferrer" onClick={onNavigate}>Online Learning</a>
+      <NavDropdown label="Portals" links={portalsLinks} onNavigate={onNavigate} />
       <Link className="nav-cta" href="/admissions" onClick={onNavigate}>Enquire now <ArrowRight size={15} /></Link>
     </>
   )
